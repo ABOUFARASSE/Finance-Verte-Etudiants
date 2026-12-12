@@ -37,6 +37,18 @@ footer{border-top:1px solid var(--line);padding:1rem 0;color:var(--muted)}
 section[id],details[id]{scroll-margin-top:4.7rem}
 }
 @media print{body,main,header{background:white;color:black}.page-layout{display:block;padding:0}.course-menu{display:none}header,main{padding:0 1rem;border:0}}
+
+.delay-path,.delay-branch{margin:0;padding:0;list-style:none}
+.delay-path{display:grid;max-width:38rem;margin-inline:auto}
+.delay-step,.delay-branch li{background:var(--paper);border:1px solid var(--line);border-radius:.5rem;padding:.75rem 1rem}
+.delay-step strong,.delay-branch strong{display:block;color:var(--hero)}
+.delay-arrow{font-size:1.55rem;font-weight:750;color:var(--accent);line-height:1.2;text-align:center;padding:.15rem}
+.delay-branch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+.delay-branch li{border-top:3px solid var(--accent)}
+.delay-result{border:2px solid var(--accent)}
+.delay-figure figcaption{margin-bottom:1rem}
+.delay-figure .delay-reading{margin:1rem 0 0}
+@media(max-width:600px){.delay-branch{grid-template-columns:1fr}}
 </style></head>
 <body><header><p>Master Finance verte · Leadership financier et conduite des projets verts</p><h1>Négocier et obtenir des engagements</h1><p>Séance 2 · 2 h 30 d’enseignement</p><p>Une centrale solaire a terminé ses essais. Le raccordement est retardé de six semaines. Qui couvre les besoins de trésorerie pendant l’attente, et à quelles conditions ?</p></header>
 <div class="page-layout"><div class="course-menu"><p class="menu-heading">Sommaire de la séance</p><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="course-navigation">Sommaire de la séance</button><nav id="course-navigation" aria-label="Sommaire"><a href="../seance-1/">Revoir la séance 1</a><a href="#objectifs">Déroulement</a><a href="#fondements">Fondements</a><a href="#atelier">Techniques</a><a href="#cas-corriges">Cas corrigés</a><a href="#dossier">Dossier chiffré</a><a href="#exercices">Exercices corrigés</a><a href="#simulation">Simulation</a><a href="#corrige">Débriefing et corrigé</a><a href="#sources">Références</a></nav></div><main>
@@ -52,7 +64,24 @@ section[id],details[id]{scroll-margin-top:4.7rem}
 <h3>Calculer un seuil de réservation</h3>
 <p>La solution de repli est une action réalisable hors accord. Le seuil de réservation traduit sa valeur en limite d’acceptation pour l’offre. Le mandat limite ce que le représentant peut engager. La cible désigne le résultat qu’il cherche à atteindre. Pour comparer des coûts, les ramener au même horizon et vérifier les délais, les garanties et les risques.</p>
 <p>Pour un coût total <var>C</var>, une contribution de l’acheteur <var>x</var>, un coût acceptable maximal du promoteur <var>R</var> et un plafond effectif de l’acheteur <var>P</var>, vérifier trois conditions. La contribution doit être comprise entre zéro et <var>C</var>, le promoteur doit payer au plus <var>R</var> et l’acheteur au plus <var>P</var>. La borne basse est donc max(0, <var>C</var> − <var>R</var>) et la borne haute min(<var>C</var>, <var>P</var>). La zone existe si la borne basse est inférieure ou égale à la borne haute. Il faut ensuite vérifier la liquidité, les conditions du prêteur et chaque autorisation.</p>
-<figure><div style="display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;text-align:center"><strong>Jalon réseau</strong><strong>Mise en service</strong><strong>Flux de trésorerie</strong><strong>Service de dette</strong></div><figcaption><strong>Schéma. Transmission du retard.</strong> Vérifier d’abord que le jalon réseau commande la mise en service. Dater ensuite les recettes déplacées et les dépenses maintenues. Rapprocher ces flux de la caisse disponible à chaque échéance et du service de dette de la période.</figcaption></figure>
+<figure class="delay-figure" aria-labelledby="transmission-retard">
+<figcaption id="transmission-retard"><strong>Transmission du retard de raccordement</strong><br>Comment un décalage technique crée un manque de trésorerie à une date précise.</figcaption>
+<div class="delay-path">
+<div class="delay-step"><strong>Le réseau n’est pas prêt à la date prévue</strong>Les essais internes de la centrale sont terminés. Les essais nécessitant le réseau et l’injection restent bloqués.</div>
+<div class="delay-arrow" aria-hidden="true">↓</div>
+<div class="delay-step"><strong>La mise en service commerciale est décalée</strong>Dans le cas étudié, le raccordement conditionne cette mise en service. Le calendrier du projet glisse de six semaines.</div>
+<div class="delay-arrow" aria-hidden="true">↓</div>
+<ul class="delay-branch">
+<li><strong>Recettes de vente décalées</strong>La centrale doit attendre de pouvoir livrer pour générer les recettes de vente prévues. Toute avance ou compensation éventuelle dépend des clauses, des preuves et des autorisations.</li>
+<li><strong>Décaissements aux dates prévues</strong>Les charges de 0,60 M MAD à J+10 et de 0,80 M MAD à J+40 restent à financer. Le paiement de dette de 1,00 M MAD à J+30 reste exigible tant qu’un report n’a pas pris effet.</li>
+</ul>
+<div class="delay-arrow" aria-hidden="true">↓</div>
+<div class="delay-step delay-result"><strong>À J+30, la caisse peut manquer de 0,70 M MAD</strong>Dans l’option A, après les charges de J+10 et l’apport reçu à J+25, il reste 0,30 M MAD en caisse. Si la dette de 1,00 M MAD doit être payée à J+30, le solde projeté est de <strong style="display:inline">0,30 − 1,00 = −0,70 M MAD</strong>. La contribution envisagée de l’acheteur est attendue à J+35.</div>
+<div class="delay-arrow" aria-hidden="true">↓</div>
+<div class="delay-step"><strong>La négociation porte d’abord sur la date critique</strong>Vérifier si un report de dette peut prendre effet avant J+30 ou si un financement relais peut être encaissé à temps. Recalculer ensuite la caisse jusqu’à J+40 pour couvrir les charges restantes.</div>
+</div>
+<p class="delay-reading"><strong>Comment lire le schéma.</strong> Le retard agit sur les recettes via la mise en service. Les dates de paiement suivent leurs propres échéanciers. Comparez les encaissements réellement disponibles à chaque date aux paiements encore exigibles. Le manque de 0,70 M MAD mesure le besoin immédiat à J+30. Le <a href="#corrige-simulation">corrigé de la simulation</a> montre comment le besoin évolue jusqu’à J+40.</p>
+</figure>
 <h3>Distinguer liquidité et couverture de la dette</h3>
 <p>Le contrat d’achat d’électricité (PPA) précise notamment les jalons, les notifications et les conséquences contractuelles du retard. Pour discuter d’une compensation, établir la disponibilité de la centrale et du réseau, relire la clause, vérifier qui contrôle chaque tâche et documenter les preuves. Le manuel ALSF–CLDP présente plusieurs mécanismes dont l’application dépend des clauses du dossier.</p>
 <p>Le <strong>ratio de couverture du service de la dette (DSCR)</strong> est le flux disponible pour le service de la dette (CFADS) divisé par le principal et les intérêts exigibles sur la même période, selon la convention de financement. Le <strong>solde de caisse à une date</strong> est le solde d’ouverture plus les encaissements reçus moins les décaissements exigibles à cette date. Une promesse de versement peut contribuer à un plan financier alors que la caisse reste insuffisante le jour du paiement. <a href="https://ppp.worldbank.org/sites/default/files/2024-07/VOLUME2-web.pdf#page=102">Banque mondiale, indicateurs de couverture</a>.</p>
