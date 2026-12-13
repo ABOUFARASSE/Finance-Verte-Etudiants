@@ -56,10 +56,11 @@ section[id],figure[id],h2[id]{scroll-margin-top:5rem}
 .metric{font-variant-numeric:tabular-nums}
 .below-floor{color:#8b2f24;font-weight:750}
 .preferred{background:var(--tint)}
+.cash-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:.65rem;align-items:end}.cash-form label{display:grid;gap:.2rem;font-weight:650}.cash-form input,.cash-form select,.cash-form button{width:100%;font:inherit;padding:.45rem;border:1px solid var(--accent);border-radius:.3rem;color:var(--ink);background:var(--paper)}.cash-form button{background:var(--tint);cursor:pointer}#cash-result{display:block;padding:.7rem;background:var(--tint);font-weight:650}
 </style></head>
 <body>
 <header><p>Master Finance verte · Leadership financier et conduite des projets verts</p><h1>Diriger sous pression et arbitrer</h1><p>Séance 3 · 2 h 30 d’enseignement</p><p>Sur le chantier, une alerte environnementale arrive le matin où l’équipe doit revoir son calendrier et son plan de trésorerie. Que décider maintenant, sur quelles preuves, et à quel moment revoir la décision ?</p></header>
-<div class="page-layout"><div class="course-menu"><p class="menu-heading">Sommaire de la séance</p><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="course-navigation">Sommaire de la séance</button><nav id="course-navigation" aria-label="Sommaire"><a href="../seance-2/">Revoir la séance 2</a><a href="#introduction-module">Introduction du module</a><a href="#objectifs">Objectifs et déroulement</a><a href="#fondements">Fondements</a><a href="#techniques">Techniques de revue</a><a href="#cas-corriges">Cas corrigés</a><a href="#exercices">Exercices corrigés</a><a href="#dossier">Dossier chiffré</a><a href="#simulation">Simulation</a><a href="#corrige">Débriefing et corrigé</a><a href="#sources">Références</a></nav></div><main>
+<div class="page-layout"><div class="course-menu"><p class="menu-heading">Sommaire de la séance</p><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="course-navigation">Sommaire de la séance</button><nav id="course-navigation" aria-label="Sommaire"><a href="../seance-2/">Revoir la séance 2</a><a href="#introduction-module">Introduction du module</a><a href="#objectifs">Objectifs et déroulement</a><a href="#fondements">Fondements</a><a href="#techniques">Techniques de revue</a><a href="#boite-outils">Boîte à outils</a><a href="#cas-corriges">Cas corrigés</a><a href="#exercices">Exercices corrigés</a><a href="#dossier">Dossier chiffré</a><a href="#simulation">Simulation</a><a href="#corrige">Débriefing et corrigé</a><a href="#sources">Références</a></nav></div><main>
 <section id="introduction-module" aria-labelledby="titre-introduction">
 <h2 id="titre-introduction">Introduction au module · Leadership financier et conduite des projets verts</h2>
 <p>Imaginez qu’un projet vert dispose déjà d’un modèle financier, d’un plan de financement et d’un calendrier. À l’approche d’une décision, l’équipe technique conteste une hypothèse, un partenaire refuse de prendre en charge un risque et des usagers demandent une réponse sur les effets du projet. Le responsable doit alors organiser le travail collectif : faire apparaître les désaccords, réunir les preuves utiles, conduire un arbitrage et s’assurer que la décision peut être exécutée.</p>
@@ -105,6 +106,51 @@ section[id],figure[id],h2[id]{scroll-margin-top:5rem}
 <p><strong>En binômes (8 min).</strong> Jouez une ouverture de revue. « Qu’a-t-on observé ? Quelle objection pourrait rendre cette option irréalisable ? » Terminez par une délégation précise. « La responsable environnement me remet la carte géoréférencée à 14 h. Si le nouveau tracé recoupe la piste, j’arrête les mouvements concernés et je saisis le comité avant autorisation de reprise. » Inversez les rôles et vérifiez que le destinataire sait à qui rendre compte.</p>
 </section>
 
+
+<section id="boite-outils"><h2>Boîte à outils du responsable de projet</h2>
+<p>Ces fiches servent pendant les huit minutes de revue guidée, puis pendant la simulation. À la première revue, utilisez les outils 1 à 3. À réception du fait nouveau, mettez à jour les outils 2 à 5. Les seuils chiffrés et les droits de décision ci-dessous appartiennent au cas fictif.</p>
+<h3>1. Alerte en une minute et confirmation en boucle fermée</h3>
+<p>Utilisez les quatre rubriques du <strong>SBAR</strong>, un format de communication structurée issu du programme TeamSTEPPS, adapté ici à la conduite de chantier. <a href="https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html">AHRQ · Guide SBAR</a>.</p>
+<div class="scroll"><table><caption>Exemple à annoncer à 14 h, au moment du fait nouveau</caption><thead><tr><th scope="col">Rubrique</th><th scope="col">Message à transmettre</th></tr></thead><tbody>
+<tr><th scope="row">Situation</th><td>« La piste nord recoupe le périmètre de protection. Le relevé signé de 14 h confirme le recoupement. »</td></tr>
+<tr><th scope="row">Contexte</th><td>« Notre décision initiale reposait sur une carte provisoire qui plaçait cette piste hors zone. »</td></tr>
+<tr><th scope="row">Appréciation</th><td>« L’accès prévu pour B est fermé. Le détour est hors zone mais la caisse tomberait à 0,15 M MAD à J+14, sous le plancher de 0,25. »</td></tr>
+<tr><th scope="row">Recommandation</th><td>« Je demande la fermeture de l’accès nord, le redéploiement sur C et un point de contrôle avec une prévision de caisse révisée. »</td></tr>
+</tbody></table></div>
+<p><strong>Lecture.</strong> Le relevé établit le recoupement. Le 0,15 M MAD est une prévision. Le redéploiement est une recommandation jusqu’à la décision du responsable. Pour confirmer l’instruction, le chef de travaux reformule l’action et l’heure de retour, puis le responsable valide ou corrige.</p>
+
+<h3>2. Tableau de bord des seuils et circuit d’escalade</h3>
+<p>Pour chaque risque, fixer l’indicateur, son seuil, la source, le responsable et l’action associée. Un tableau de bord sert à décider quand intervenir et vers quelle autorité remonter une exception. <a href="https://www.gov.uk/government/publications/orange-book/the-orange-book-management-of-risk-principles-and-concepts">HM Treasury · Orange Book, sections D14–D15</a>.</p>
+<div class="scroll"><table><caption>Seuils applicables au chantier fictif</caption><thead><tr><th scope="col">Signal</th><th scope="col">Déclencheur et preuve</th><th scope="col">Action et autorité</th><th scope="col">Condition de réexamen</th></tr></thead><tbody>
+<tr><th scope="row">Accès</th><td>Carte absente ou recoupement confirmé par le relevé signé.</td><td>Le chef de travaux retient les mouvements concernés. Le responsable de projet maintient la mesure et saisit le comité si l’option requiert une décision hors mandat.</td><td>Itinéraire hors zone vérifié et autorisation prévue au protocole.</td></tr>
+<tr><th scope="row">Liquidité</th><td>Solde projeté sous 0,25 M MAD à J+7 ou J+14, d’après le plan de caisse daté.</td><td>Le financier chiffre le manque, précise sa date et soumet le besoin au responsable. Le comité décide d’une injection de fonds.</td><td>Encaissement vérifié, ou modification autorisée des flux. Recalcul aux deux dates.</td></tr>
+<tr><th scope="row">Calendrier</th><td>L’accès ou la disponibilité d’un lot remet en cause le planning utilisé pour décider.</td><td>Le responsable technique produit un planning actualisé. Le responsable arbitre dans son mandat ou saisit le comité.</td><td>Planning révisé et conséquences de caisse vérifiées.</td></tr>
+</tbody></table></div>
+<p><strong>Lecture.</strong> À 14 h, l’alerte sur l’accès déclenche une mesure conservatoire immédiate. En parallèle, la projection à 0,15 M MAD ouvre une saisine financière si le groupe veut garder B avec détour. Un seul signal peut déclencher plusieurs actions avec des autorités différentes.</p>
+
+<h3>3. Matrice d’arbitrage à contraintes d’abord</h3>
+<div class="scroll"><table><caption>Comparaison des options après le relevé de 14 h</caption><thead><tr><th scope="col">Option</th><th scope="col">Accès environnemental</th><th scope="col">Marge au seuil à J+7 / J+14</th><th scope="col">Retard estimé</th><th scope="col">Décision dans le mandat</th></tr></thead><tbody>
+<tr><th scope="row">B initial</th><td>Piste fermée</td><td>Sans objet pour la décision</td><td>+7 j selon le tracé initial</td><td>Écarter le tracé initial</td></tr>
+<tr><th scope="row">B avec détour</th><td>Hors zone, sous réserve de commande</td><td>+0,25 / <strong class="below-floor">−0,10 M MAD</strong></td><td>+9 j</td><td>Soumettre le besoin au comité pour conserver cette option</td></tr>
+<tr><th scope="row">C</th><td>Lot indépendant, accès hors zone</td><td>+0,45 / +0,07 M MAD</td><td>+11 j</td><td>Activer dans le mandat donné</td></tr></tbody></table></div>
+<p><strong>Lecture.</strong> La marge est le solde de caisse diminué du plancher. Les deux jours gagnés par B avec détour deviennent pertinents si le manque financier peut être couvert à temps. Vérifiez ensuite que le délai annoncé reste crédible et demandez quel fait pourrait invalider C.</p>
+
+<h3>4. Test interactif de trésorerie et seuil de décision</h3>
+<p>Le calculateur part de B avec détour. Modifiez le montant et la date d’un apport hypothétique, ou ajoutez un surcoût. Les montants sont en <strong>M MAD</strong>. Un apport disponible le jour d’une échéance est supposé encaissé avant son paiement. Le scénario de départ n’intègre aucun apport.</p>
+<form id="test-caisse" class="cash-form">
+<label>Apport hypothétique <input id="cash-in" type="number" min="0" step="0.01" value="0" required></label>
+<label>Date d’encaissement <select id="cash-date"><option value="7">Avant ou à J+7</option><option value="14" selected>Après J+7 et au plus tard à J+14</option><option value="15">Après J+14</option></select></label>
+<label>Surcoût payé à J+14 <input id="cash-extra" type="number" min="0" step="0.01" value="0" required></label>
+<button type="submit">Recalculer les soldes</button>
+</form>
+<p><output id="cash-result" for="cash-in cash-date cash-extra" aria-live="polite">J+7 : 0,50 M MAD. J+14 : 0,15 M MAD. Manque au plancher à J+14 : 0,10 M MAD.</output></p>
+<p><strong>Calcul à reproduire.</strong> Sans apport, J+7 = 1,40 − 0,90 = 0,50 et J+14 = 0,50 − 0,35 = 0,15. À chaque date, ajoutez uniquement l’apport déjà encaissé et retranchez le surcoût s’il est exigible à cette date. Avec 0,10 M MAD à J+14 et sans surcoût, le solde atteint exactement 0,25 M MAD. Avec un surcoût de 0,03 M MAD le même jour, il faut 0,13 M MAD pour atteindre le seuil. Testez ensuite un apport de 0,13 M MAD après J+14 et expliquez pourquoi il arrive trop tard.</p>
+
+<h3>5. Journal de décision et consigne exécutable</h3>
+<p>Dans le journal, consigner au moment de décider l’heure, les éléments disponibles, l’objection entendue, les options comparées, le décideur et le motif. Ajouter ensuite l’heure du fait nouveau et la décision révisée. Pour chaque délégation, indiquer l’action, son titulaire, la date et l’heure, la preuve et l’instance qui traite un écart.</p>
+<aside><strong>Consigne à relire à voix haute.</strong> « Chef de travaux, fermez la piste nord maintenant et confirmez la fermeture par un relevé de chantier. Préparez le redéploiement sur C et revenez au point de 16 h avec le planning du lot indépendant. Responsable financier, remettez à ce même point les soldes à J+7 et J+14. Si l’un des soldes projetés est inférieur à 0,25 M MAD, je saisis le comité avec le montant manquant et la date de paiement. »</aside>
+<p><strong>Contrôle de la délégation.</strong> Demandez au chef de travaux de reformuler. L’heure de vérification du planning est 16 h. La fermeture est immédiate. Ces deux éléments doivent être entendus et consignés distinctement.</p>
+</section>
 <section id="cas-corriges"><h2>3. Deux cas corrigés</h2>
 <h3>Cas 1 · Réagir à un signal avant d’en connaître la cause (14 min)</h3>
 <p>À 8 h 30, une technicienne signale de l’eau trouble en aval du chantier. Elle transmet deux photos géolocalisées. Le chef de travaux estime qu’il s’agit d’un effet de la pluie. Le plan du projet prévoit l’arrêt provisoire des travaux à proximité de l’exutoire en cas d’écoulement trouble observé, avec contrôle amont–aval avant reprise. Un camion est attendu à 10 h. La piste d’accès croise la zone concernée. Préparez l’intervention du responsable et les vérifications à déléguer.</p>
@@ -170,4 +216,18 @@ links.forEach(lien=>lien.addEventListener('click',()=>{
  }
 }));
 addEventListener('hashchange',ouvrirCorrige);
-ouvrirCorrige();</script></body></html>
+ouvrirCorrige();
+const cashForm=document.getElementById('test-caisse');
+const cashValue=id=>Math.round(Number(document.getElementById(id).value)*100);
+const cashFormat=n=>(n/100).toLocaleString('fr-FR',{minimumFractionDigits:2,maximumFractionDigits:2});
+cashForm.addEventListener('submit',event=>{
+ event.preventDefault();
+ const amount=cashValue('cash-in');
+ const date=Number(document.getElementById('cash-date').value);
+ const extra=cashValue('cash-extra');
+ const j7=50+(date<=7?amount:0);
+ const j14=15+(date<=14?amount:0)-extra;
+ const describe=(day,value)=>'J+'+day+' : '+cashFormat(value)+' M MAD ('+(value<25?'manque au plancher de ':'marge au-dessus du plancher de ')+cashFormat(Math.abs(value-25))+' M MAD).';
+ document.getElementById('cash-result').textContent=describe(7,j7)+' '+describe(14,j14);
+});
+</script></body></html>
